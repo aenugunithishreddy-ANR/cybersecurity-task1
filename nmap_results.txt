@@ -1,0 +1,40 @@
+# Nmap 7.98 scan initiated Mon Sep 22 21:34:23 2025 as: nmap -sS -oN nmap_results.txt 192.168.0.0/24
+Nmap scan report for 192.168.0.1
+Host is up (0.0026s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+53/tcp   open  domain
+80/tcp   open  http
+1900/tcp open  upnp
+MAC Address: D8:47:32:13:F9:B5 (TP-Link Technologies)
+
+Nmap scan report for 192.168.0.100
+Host is up (0.021s latency).
+All 1000 scanned ports on 192.168.0.100 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 06:45:5E:C3:EA:0D (Unknown)
+
+Nmap scan report for 192.168.0.101
+Host is up (0.085s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+5060/tcp filtered sip
+MAC Address: A6:CB:8F:36:0D:4B (Unknown)
+
+Nmap scan report for 192.168.0.107
+Host is up (0.080s latency).
+All 1000 scanned ports on 192.168.0.107 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: B0:FC:36:E2:72:D3 (CyberTAN Technology)
+
+Nmap scan report for 192.168.0.103
+Host is up (0.00078s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+6881/tcp open  bittorrent-tracker
+
+# Nmap done at Mon Sep 22 21:34:48 2025 -- 256 IP addresses (5 hosts up) scanned in 24.95 seconds
